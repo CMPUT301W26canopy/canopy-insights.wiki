@@ -28,13 +28,14 @@ If a QR code is scanned, the application routes the user directly to the same ev
 * Display event summaries
 * Open detailed event page on selection
 
-**userstroies covered:** R2, R3, R4, R16, R17
+**userstroies covered:** R2, R3, R4, R17
 
 
 ## 2. Joining the Waiting List
-<img width="375" height="812" alt="screen4" src="https://github.com/user-attachments/assets/18223d28-9b1b-4f05-8d3c-d5dd6b918487" />
-<img width="375" height="812" alt="screen5" src="https://github.com/user-attachments/assets/16664a54-1019-482e-824d-bef7bf544f09" />
-
+<p align="center">
+  <img src="doc/mockupsupdated/screen7.png" width="300">
+  <img src="doc/mockupsupdated/screen6.png" width="300">
+</p>
 
 
 After reviewing the event information, the user chooses to join the event.
@@ -53,7 +54,7 @@ The interface updates to indicate the user is now on the waiting list.
 * Verify location if required
 * Update status to waiting list
 
-**userstories covered:** R5, R6, R7, R19
+**userstories covered:** R5, R7, R19
 
 
 ## 3. Organizer Creates Event and Runs Lottery
@@ -102,4 +103,4 @@ After the event occurs, participation is recorded and the event appears in the u
 * Record attendance
 * Display participation history
 
-**userstories covered:** R7, R13, R15, R18
+**userstories covered:** R7, R13, R15
