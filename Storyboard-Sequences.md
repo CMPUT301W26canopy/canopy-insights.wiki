@@ -32,11 +32,8 @@ If a QR code is scanned, the application routes the user directly to the same ev
 
 
 ## 2. Joining the Waiting List
-<p align="center">
-  <img src="doc/mockupsupdated/screen7.png" width="300">
-  <img src="doc/mockupsupdated/screen6.png" width="300">
-</p>
-
+<img width="1103" height="338" alt="story1" src="https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/mockupsupdated/screen7.png?raw=true" />
+<img width="1103" height="338" alt="story1" src="https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/mockupsupdated/screen6.png?raw=true" />
 
 After reviewing the event information, the user chooses to join the event.
 
