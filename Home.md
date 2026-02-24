@@ -10,4 +10,4 @@ This is team Canopy's wiki for our Winter 2026 CMPUT301 project at the Universit
 | Fasih | fasih1 |
 
 ## CRC Cards
-[text](url)
+[Link to CRC Cards](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/CRC-Cards)
