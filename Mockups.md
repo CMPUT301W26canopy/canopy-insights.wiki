@@ -18,6 +18,3 @@
 <img width="187.5" height="406" alt="screen17" src="https://github.com/user-attachments/assets/51c6dab4-d312-4f97-a564-74c0a853b36a" />
 <img width="187.5" height="406" alt="screen18" src="https://github.com/user-attachments/assets/0eb26211-5599-41d5-969a-b76c1c757d22" />
 
-
-
-# Storyboard Sequences
