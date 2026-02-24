@@ -18,3 +18,6 @@ This is team Canopy's wiki for our Winter 2026 CMPUT301 project at the Universit
 
 [Project Mockups](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/Mockups)
 - [Folder of raw images](https://github.com/CMPUT301W26canopy/canopy-insights/tree/ea1e1d4bbe94e6fe185a0a0e7dc472b7d8303583/doc/mockupsupdated)
+
+[Storyboard sequence](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/Storyboard-Sequences)
+- [Original file](https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/StoryboardSequences.md)
