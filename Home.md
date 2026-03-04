@@ -21,3 +21,5 @@ This is team Canopy's wiki for our Winter 2026 CMPUT301 project at the Universit
 
 [Storyboard sequence](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/Storyboard-Sequences)
 - [Original file](https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/StoryboardSequences.md)
+
+[Meeting Notes](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/Meeting-Notes)
