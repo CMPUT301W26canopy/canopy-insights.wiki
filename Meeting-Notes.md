@@ -15,3 +15,17 @@
   - For the story board set it up in github 
     - Makes it so nobody is working on the same thing at the same time
     - Makes it so we know what needs to be reviewed
+
+###March 5th
+- Make something runnable for part 3
+  - Include something in the readme to how to run/use what we have so far
+- Have something unique in our project. WOW factor
+- No need to submit anything, he can check it through our github
+- Due next Friday, that is what will be marked
+  - We are free to add stuff before the demo
+- Make sure to add tests as we go
+  - At least 10, 15-20 is a safe bet so he knows we are actually doing stuff
+  - Can be like 3 test files with 3 tests each. Obviously do more
+- Set up GitHub actions like we did in this lab
+- Check the discord for more
+
