@@ -16,7 +16,7 @@
     - Makes it so nobody is working on the same thing at the same time
     - Makes it so we know what needs to be reviewed
 
-###March 5th
+### March 5th
 - Make something runnable for part 3
   - Include something in the readme to how to run/use what we have so far
 - Have something unique in our project. WOW factor
