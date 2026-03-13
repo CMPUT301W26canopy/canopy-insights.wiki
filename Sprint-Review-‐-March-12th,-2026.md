@@ -19,3 +19,7 @@
   * Have persistence of signed in across activities.
 *
 *
+
+# User stories affected : 
+*
+*
