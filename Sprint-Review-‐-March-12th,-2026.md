@@ -7,9 +7,9 @@
 
 # Progress:
 * Jacob
-  *Implemented ability to create events
-  *Implemented QR code generation on successful event creation
-  *Able to scan QR codes saved in device library
+  * Implemented ability to create events
+  * Implemented QR code generation on successful event creation
+  * Able to scan QR codes saved in device library
 * Heeya
   * Implemented a view to view an event pulling specific details of event
   * Created a view to log in/ sign up where the user can update/delete account, and view inbox (notifications)
