@@ -1,7 +1,7 @@
 # Attendance:
 1. Jacob
 2. Heeya
-3.
+3. Sri Harshith
 4.
 
 
@@ -13,7 +13,9 @@
 * Heeya
   * Implemented a view to view an event pulling specific details of event
   * Created a view to log in/ sign up where the user can update/delete account, and view inbox (notifications)
-*
+* Sri Harshith
+  * Updated StoryBoardSequences
+  * added Java classes and xml files related to Organizer's My Events' page
 *
 
 # Goals:
