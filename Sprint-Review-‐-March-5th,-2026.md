@@ -1,7 +1,7 @@
 # Attendance:
 1. Jacob
 2. Heeya
-3.
+3. Sri Harshith
 4.
 
 
