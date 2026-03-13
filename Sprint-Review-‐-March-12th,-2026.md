@@ -21,5 +21,8 @@
 *
 
 # User stories affected : 
-*
-*
+* Completed 
+  * 01.02.01, 01.02.02, 01.02.04 
+  
+* In progress
+  * …
