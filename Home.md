@@ -26,5 +26,7 @@ This is team Canopy's wiki for our Winter 2026 CMPUT301 project at the Universit
 [Meeting Notes](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/Meeting-Notes)
 
 # Part 3 Deliverables:
+[Link to the UML Diagram](https://drive.google.com/file/d/1qprrFmV8dDVJoNW3srl7sEy4T-7TR8_O/view?usp=sharing)
+
 
 
