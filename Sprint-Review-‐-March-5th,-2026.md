@@ -10,8 +10,8 @@
   * Created Project board
 * Heeya
   * Fixed user stories to be consistent with project description 
-
-*
+* Sri Harshith
+  * Created Basic layouts for the home screen with filter search and navigation bar
 *
 
 # Goals:
@@ -20,8 +20,7 @@
 * Heeya
   * work on viewing an event and it’s waiting list
 * Sri Harshith
-  * Created Basic Layouts for eventfeed(homesceen) and navigation bar
-*
+  * Integrate firestore and create Organizer views*
 
 # User stories affected : 
 *
