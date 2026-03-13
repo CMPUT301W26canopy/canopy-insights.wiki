@@ -19,7 +19,8 @@
   * Work on event creation
 * Heeya
   * work on viewing an event and it’s waiting list
-*
+* Sri Harshith
+  * Created Basic Layouts for eventfeed(homesceen) and navigation bar
 *
 
 # User stories affected : 
