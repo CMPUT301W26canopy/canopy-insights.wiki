@@ -27,6 +27,7 @@ This is team Canopy's wiki for our Winter 2026 CMPUT301 project at the Universit
 
 # Part 3 Deliverables:
 [Link to the UML Diagram](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/UML-Diagram)
+[Storyboard mock up update](https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/StoryboardSequences.md)
 
 
 
