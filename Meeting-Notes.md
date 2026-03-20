@@ -29,3 +29,8 @@
 - Set up GitHub actions like we did in this lab
 - Check the discord for more
 
+### March 19th
+- Need to have more user stories done
+  - Can break down a user story to show parts are done
+- Read me should include set up, like dependencies or what is needed to run your program
+- Mockups look different from the product, few differences is fine, but if significantly changed, update mock ups
