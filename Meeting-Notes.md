@@ -36,4 +36,5 @@
 - Mockups look different from the product, few differences is fine, but if significantly changed, update mock ups
 
 ### March 26th
-- if you’re short on time , you can use an for Java docs and test cases, just make sure you understand them
+- if you’re short on time , you can use ai for Java docs and test cases, just make sure you understand them
+
