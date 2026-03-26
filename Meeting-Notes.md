@@ -34,3 +34,6 @@
   - Can break down a user story to show parts are done
 - Read me should include set up, like dependencies or what is needed to run your program
 - Mockups look different from the product, few differences is fine, but if significantly changed, update mock ups
+
+### March 26th
+- if you’re short on time , you can use an for Java docs and test cases, just make sure you understand them
