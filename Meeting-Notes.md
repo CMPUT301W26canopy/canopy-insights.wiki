@@ -38,3 +38,5 @@
 ### March 26th
 - if you’re short on time , you can use ai for Java docs and test cases, just make sure you understand them
 
+### April 2nd
+- if you’re short on time , you can use ai for Java docs and test cases, just make sure you understand them
