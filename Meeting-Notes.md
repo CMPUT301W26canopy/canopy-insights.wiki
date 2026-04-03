@@ -39,4 +39,12 @@
 - if you’re short on time , you can use ai for Java docs and test cases, just make sure you understand them
 
 ### April 2nd
+- Ideally check if you have a device that works with the projector, before the demo.
+- For 5 minute demo, aim for 3 minutes, 1 minute at start for set up, 3 minutes demo, and 1 minute questions
+- Almost guarantee that questions are asked, if a TA doesn't, the professor would ask it, so let our TA know if we have a prepared question for him to ask
+- Questions may be like  "How did you implement ________ ? "
+- Update mocks ups to look like project if its inconsistent
+- Documentaion, Code, and other parts are due monday, but things may be slightly changed for the demo. Everything else will come from your repository on April 6th. 
+- CSV file can be just current information, no need for account ID
+- To show wow factor, really highlight it, and how its different or unique.
 
