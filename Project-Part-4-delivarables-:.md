@@ -18,10 +18,18 @@
 9. Demonstration:
    - Demonstrations will be conducted next week in the lab section
 10. Tool Use:
-   - See section at the end
+   - 
 
 # Extra:
 Wow factor : 
+  - For our wow factor, we did comment threads (replys) and liking comments (reacting), as this was an example on the project description
+   [Project link ](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+~~~~~~~~~~~~~
+2. Commenting system
+  - Can reply to a comment and make comment threads
+  - React to a comment
+~~~~~~~~~~~~~
+Users can post comments to an event as originally required, but also reply to comments, and react by liking, or unliking them. Comments can be removed by the poster, an event organizer, or an admin.
 
 
 
