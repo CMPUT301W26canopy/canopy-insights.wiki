@@ -2,7 +2,7 @@
 1. Addressing feedback:
    - See section at the end
 2. Code Base of Prototype:
-   - 
+   - Code is in our repository, variable names are descriptive, and each class follows a naming convention
 3. Code Documentation:
    - 
 4. Test Cases:
@@ -34,3 +34,8 @@ Users can post comments to an event as originally required, but also reply to co
 
 
 # Fixing based on previous Feedback
+
+Fixing tool use : 
+- due to limited members, a peer review was not available for merging every PR. However, we did do peer reviews for several of our PRs.
+  - An example PR #98 Finalize Comment management in Admin Dashboard, it was tested by another pulling the code into another branch with the main. Merge conflicts were committed, and then merged.
+
