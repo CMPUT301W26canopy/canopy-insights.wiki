@@ -1,25 +1,25 @@
 # Deliverables
-1. Addressing feedback:
+## 1. Addressing feedback:
    - See section at the end
-2. Code Base of Prototype:
+## 2. Code Base of Prototype:
    - Code is in our repository, variable names are descriptive, and each class follows a naming convention
-3. Code Documentation:
+## 3. Code Documentation:
    - 
-4. Test Cases:
+## 4. Test Cases:
    - 
-5. Object-Oriented Design
+## 5. Object-Oriented Design
    - 
-6. Product Backlog:
+## 6. Product Backlog:
    - 
-7. User Interface Mockups and Storyboards:
+## 7. User Interface Mockups and Storyboards:
    - See our updated mockups on the story board, zoom in to see clearly, it may take a few seconds to load.
    - <img width="822" height="669" alt="Screenshot 2026-03-13 190133" src="https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/MUandStoryBoardPT4.png" />
 
-8. Sprint Planning and Reviews:
+## 8. Sprint Planning and Reviews:
    - 
-9. Demonstration:
+## 9. Demonstration:
    - Demonstrations will be conducted next week in the lab section
-10. Tool Use:
+## 10. Tool Use:
    - 
 
 # Extra:
