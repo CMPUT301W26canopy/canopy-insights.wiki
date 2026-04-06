@@ -6,19 +6,18 @@
 
 
 # Progress:
-* 
-  *
+
 * Heeya
-  * 
+  * Implemented a singleton method so user is signed in/out across all activities
 * Sri
-  * 
+  * Run lottery and and join waiting list is now working
 * Fasih
 
 # Goals:
 * 
   * 
 * Heeya
-  * 
+  * To implement cohosts aswell as the private/public functions 
 * Sri
   * 
 * Fasih
