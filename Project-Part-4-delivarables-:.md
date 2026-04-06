@@ -16,7 +16,7 @@
    - <img width="822" height="669" alt="Screenshot 2026-03-13 190133" src="https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/MUandStoryBoardPT4.png" />
 
 ## 8. Sprint Planning and Reviews:
-   - 
+   - Our sprint review includes attendance and what we worked on as minimum, and then our goals if applicable, along with user stories affected
 ## 9. Demonstration:
    - Demonstrations will be conducted next week in the lab section
 ## 10. Tool Use:
@@ -44,6 +44,7 @@ Fixing tool use :
   - An not explicit example PR #98 Finalize Comment management in Admin Dashboard, it was tested by another pulling the code into another branch with the main. Merge conflicts were committed, and then merged.
 
 Code base, Code documentation, Test cases are mentioned above.
+Sprint review attendance. While parts may be edited later, our attendance is truthful. Order is by ccid, if a person is not present, their spot remains blank for easy reference.
 
 
 
