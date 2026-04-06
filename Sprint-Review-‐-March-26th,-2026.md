@@ -17,11 +17,11 @@
 * 
   * 
 * Heeya
-  * To implement cohosts aswell as the private/public functions 
+  * To implement cohosts as well as the private/public functions 
 * Sri
   * 
 * Fasih
 
 # User stories affected : 
-*
+* Multiple were progressed on, but not completely done (not closed)
 *
