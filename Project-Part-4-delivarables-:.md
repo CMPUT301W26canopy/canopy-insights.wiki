@@ -8,7 +8,7 @@
 ## 4. Test Cases:
    - 
 ## 5. Object-Oriented Design
-   - 
+   - [Final UML Diagram](https://github.com/CMPUT301W26canopy/canopy-insights/wiki/Part-4-Final-UML)
 ## 6. Product Backlog:
    - 
 ## 7. User Interface Mockups and Storyboards:
