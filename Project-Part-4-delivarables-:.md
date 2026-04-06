@@ -12,7 +12,7 @@
 6. Product Backlog:
    - 
 7. User Interface Mockups and Storyboards:
-   - See our updated mockups on the story board
+   - See our updated mockups on the story board, zoom in to see clearly, it may take a few seconds to load.
    - <img width="822" height="669" alt="Screenshot 2026-03-13 190133" src="https://github.com/CMPUT301W26canopy/canopy-insights/blob/main/doc/MUandStoryBoardPT4.png" />
 
 8. Sprint Planning and Reviews:
