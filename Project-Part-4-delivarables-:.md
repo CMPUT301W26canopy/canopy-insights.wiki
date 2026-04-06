@@ -46,5 +46,5 @@ Fixing tool use :
 Code base, Code documentation, Test cases are mentioned above.
 Sprint review attendance. While parts may be edited later, our attendance is truthful. Order is by ccid, if a person is not present, their spot remains blank for easy reference.
 
-
+Finally , for user guide, see README for set up and dependencies. As for navigation as a user, please refer to our mockups story board for basic navigation for our 3 roles.
 
