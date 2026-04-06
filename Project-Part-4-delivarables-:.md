@@ -39,5 +39,7 @@ Users can post comments to an event as originally required, but also reply to co
 
 Fixing tool use : 
 - due to limited members, a peer review was not available for merging every PR. However, we did do peer reviews for several of our PRs.
-  - An example PR #98 Finalize Comment management in Admin Dashboard, it was tested by another pulling the code into another branch with the main. Merge conflicts were committed, and then merged.
+  - An example PR #114 had a review made by another and then merged with comments
+  - An not explicit example PR #98 Finalize Comment management in Admin Dashboard, it was tested by another pulling the code into another branch with the main. Merge conflicts were committed, and then merged.
+- 
 
